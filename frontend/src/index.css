@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+.nav-link{
+  margin-left: 40px;
+}
+
+/* FULL HERO BACKGROUND */
+#supportHero {
+  background-color: #387ed1;   /* Zerodha blue */
+  color: white;
+  font-family: sans-serif;
+}
+
+/* TOP WRAPPER (Support Portal + Track Tickets) */
+#supportWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#supportWrapper h4 {
+  font-weight: 500;
+}
+
+#supportWrapper a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+#supportWrapper a:hover {
+  text-decoration: underline;
+}
+
+/* SEARCH SECTION */
+#supportHero input {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* LINKS UNDER SEARCH BAR */
+#supportHero .col-6 a {
+  color: white;
+  text-decoration: underline;
+  margin-right: 18px;
+  font-size: 14px;
+}
+
+#supportHero .col-6 a:hover {
+  opacity: 0.8;
+}
+
+/* FEATURED LIST */
+#supportHero ol {
+  padding-left: 18px;
+}
+
+#supportHero li {
+  margin-bottom: 10px;
+}
+
+#supportHero li a {
+  color: white;
+  text-decoration: underline;
+  font-size: 14px;
+}
